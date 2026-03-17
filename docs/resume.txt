@@ -25,7 +25,7 @@ Project Resume / Activity Log
    - Set up `.env` template in `config/` for secure credential storage
    - Developed `src/scripts/test_postgres_connection.py` to validate database access
    - Ready to test connection via script execution.
+   - Initialized remote repository connection (`origin` linked to GitHub) and pushed codebase to `main`.
 
 5. Pending Actions
-   - Create remote `snowflake-project` repository on GitHub and link the origin.
    - Configure actual credentials in `.env` and verify Server 1 connection.
