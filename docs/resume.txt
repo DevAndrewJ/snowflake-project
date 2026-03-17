@@ -27,5 +27,10 @@ Project Resume / Activity Log
    - Ready to test connection via script execution.
    - Initialized remote repository connection (`origin` linked to GitHub) and pushed codebase to `main`.
 
-5. Pending Actions
+5. Sales Database Mockup
+   - Created `src/sql/create_sales_table.sql` for the core Sales table DDL.
+   - Designed `src/sql/insert_sales_data.sql` to leverage PostgreSQL sequence generation and random functions mapping 50 dummy data rows.
+   - Built a Python orchestrator `src/scripts/setup_sales_db.py` to securely apply these SQL files.
+
+6. Pending Actions
    - Configure actual credentials in `.env` and verify Server 1 connection.
