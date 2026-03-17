@@ -19,5 +19,13 @@ Project Resume / Activity Log
      - `config/`
    - Created the initial commit with the new setup.
 
-4. Pending Actions
+4. Source System Connectivity (PostgreSQL Server 1)
+   - Created isolated Python virtual environment (`.venv`)
+   - Installed connection dependencies: `pg8000` and `python-dotenv`
+   - Set up `.env` template in `config/` for secure credential storage
+   - Developed `src/scripts/test_postgres_connection.py` to validate database access
+   - Ready to test connection via script execution.
+
+5. Pending Actions
    - Create remote `snowflake-project` repository on GitHub and link the origin.
+   - Configure actual credentials in `.env` and verify Server 1 connection.
