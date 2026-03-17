@@ -1,0 +1,23 @@
+Project Resume / Activity Log
+=============================
+
+1. Environment Verification
+   - Checked Git, Python, and SQLTools installation. Everything is present.
+
+2. Dataset Integration
+   - Downloaded `tips.csv` dataset and saved it as `Sales.csv` in the `data/raw/` directory.
+
+3. Project Structure & Version Control
+   - Initialized local Git repository.
+   - Refactored the project workspace to follow standard Data Engineering conventions.
+   - Current Structure:
+     - `data/` (with `raw/` and `processed/` subdirectories)
+     - `src/` (with `sql/` and `scripts/` subdirectories)
+     - `docs/` (where this document now lives)
+     - `notebooks/`
+     - `tests/`
+     - `config/`
+   - Created the initial commit with the new setup.
+
+4. Pending Actions
+   - Create remote `snowflake-project` repository on GitHub and link the origin.
